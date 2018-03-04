@@ -6,4 +6,8 @@ Welcome to the JustGo-Android-App wiki!
 
 [Public interface Place implements](https://developers.google.com/android/reference/com/google/android/gms/location/places/Place?hl=zh-cn)
 
+[附近搜索示例](https://developers.google.com/places/web-service/search)
+
+[json 转换 java](http://www.jsonschema2pojo.org/)
+
 
