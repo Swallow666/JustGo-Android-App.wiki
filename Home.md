@@ -1,7 +1,9 @@
 Welcome to the JustGo-Android-App wiki!
 
+[Google Place Api 地点 ID 和详情](https://developers.google.com/places/android-api/place-details?hl=zh-cn)
+
 [Google Place Api 地点类型](https://developers.google.com/places/supported_types?hl=zh-cn)
 
 [Public interface Place implements](https://developers.google.com/android/reference/com/google/android/gms/location/places/Place?hl=zh-cn)
 
-[Google Place Api 地点 ID 和详情](https://developers.google.com/places/android-api/place-details?hl=zh-cn)
+
